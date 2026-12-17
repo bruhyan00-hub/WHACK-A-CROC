@@ -1,2 +1,2 @@
 # WHACK-A-CROC
-A game development in java that uses java swing where are you whack a damn croc with a slipper.
+A game development in java that uses java swing where as you whack a damn corrupt croc with a slipper.
